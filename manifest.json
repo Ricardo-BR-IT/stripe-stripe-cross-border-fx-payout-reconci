@@ -1,0 +1,27 @@
+{
+  "slug": "stripe-stripe-cross-border-fx-payout-reconci",
+  "name": "Stripe Cross-Border FX Payout Reconciliation Engine",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • FinOps & Treasury Automation",
+  "pitch_summary": "Automates the reconciliation of Stripe multi-currency payout settlements against local bank ledger entries, identifying FX spread leakage and bank fee discrepancies in real-time. Reduces manual treasury accounting time by 85% by auto-matching Stripe Payout objects to bank statement imports via Stripe API v1.",
+  "price_display": "$199/mo",
+  "actions": [
+    "reconcile_fx_payout_variance",
+    "calculate_net_settlement_margin",
+    "generate_treasury_audit_report"
+  ],
+  "sample_payload": {
+    "payout_id": "po_1Nq8x2Lkd92kLp09",
+    "bank_ledger_amount": 4850.25,
+    "target_currency": "EUR",
+    "fx_threshold_tolerance": 0.005,
+    "include_fee_breakdown": true,
+    "reconciliation_date": "2023-10-27"
+  },
+  "scopes": [
+    "read_write",
+    "payouts_read",
+    "balance_read"
+  ],
+  "payment_url": "https://buy.stripe.com/eVq7sNaoh9Ki1lOdIv9N11U"
+}
